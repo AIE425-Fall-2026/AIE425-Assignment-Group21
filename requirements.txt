@@ -1,0 +1,8 @@
+# AIE425 Assignment 1 (Group 21)
+# Team: Mahmoud Adel (223105471), Esmail hamed (223105568), Mohamed Adel (223105470)
+# Exact package versions used in the fresh Python 3.12.16 execution.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==13.0.0
