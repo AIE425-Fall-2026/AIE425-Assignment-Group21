@@ -1,0 +1,87 @@
+{
+  "seed": 425,
+  "dataset_name": "MovieLens 1M (GroupLens Research)",
+  "source_url": "https://grouplens.org/datasets/movielens/1m/",
+  "cleaning": {
+    "raw_ratings_count": 1000209,
+    "invalid_records_removed": 0,
+    "duplicate_user_item_removed": 0,
+    "duplicate_resolution_rule": "Sort ascending by Unix timestamp and retain the most recent rating record per (user_id, item_id).",
+    "clean_ratings_count": 1000209,
+    "active_users": 6040,
+    "active_rated_movies": 3706,
+    "catalog_movies_total": 3883,
+    "catalog_movies_unrated_cold_start": 177,
+    "clean_movies_missing_cells": 0,
+    "clean_users_missing_cells": 0
+  },
+  "matrix": {
+    "m_users": 6040,
+    "n_active_items": 3706,
+    "n_catalog_items": 3883,
+    "n_observed_ratings": 1000209,
+    "density_active_pct": 4.468362562231285,
+    "sparsity_active_pct": 95.53163743776872,
+    "density_full_catalog_pct": 4.264679797998748,
+    "sparsity_full_catalog_pct": 95.73532020200125,
+    "train_density_active_pct": 3.5746891562992533
+  },
+  "splits": {
+    "train_test": {
+      "train_rows": 800167,
+      "holdout_rows": 200042,
+      "holdout_fraction": 0.20000019995820872,
+      "train_unique_users": 6040,
+      "train_unique_items": 3706,
+      "holdout_unique_users": 6032,
+      "holdout_unique_items": 3456,
+      "repaired_to_preserve_coverage": 28,
+      "swapped_to_preserve_exact_ratio": 28
+    },
+    "subtrain_valid": {
+      "train_rows": 640134,
+      "holdout_rows": 160033,
+      "holdout_fraction": 0.19999950010435322,
+      "train_unique_users": 6040,
+      "train_unique_items": 3706,
+      "holdout_unique_users": 6024,
+      "holdout_unique_items": 3411,
+      "repaired_to_preserve_coverage": 36,
+      "swapped_to_preserve_exact_ratio": 36
+    }
+  },
+  "targets": {
+    "tertile_cutoffs_n_train": [
+      45.0,
+      125.0
+    ],
+    "eligible_pool_size": 4238,
+    "n_targets": 30,
+    "n_target_test_pairs": 1254,
+    "n_target_valid_pairs": 936,
+    "n_target_test_unique_items": 856,
+    "n_target_valid_unique_items": 717,
+    "n_single_rating_items_full": 114
+  },
+  "verification_checks": {
+    "min_users_ge_1000": true,
+    "min_items_ge_500": true,
+    "min_ratings_ge_100000": true,
+    "ratings_integer_1_to_5": true,
+    "no_duplicate_user_item": true,
+    "zero_missing_cells_movies_clean": true,
+    "zero_missing_cells_users_clean": true,
+    "train_test_disjoint_and_exhaustive": true,
+    "subtrain_valid_disjoint_and_exhaustive": true,
+    "every_test_user_in_train": true,
+    "every_test_item_in_train": true,
+    "every_valid_user_in_subtrain": true,
+    "every_valid_item_in_subtrain": true,
+    "thirty_targets_selected": true,
+    "targets_ge_20_train": true,
+    "targets_ge_10_test": true,
+    "ten_targets_per_activity_group": true,
+    "exact_rounded_holdout_counts": true,
+    "sparse_matrix_stores_no_zeros": true
+  }
+}
